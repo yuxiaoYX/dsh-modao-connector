@@ -1,0 +1,3 @@
+- insert:
+    - id: modao-connector
+      name: 'dsh-modao-connector'

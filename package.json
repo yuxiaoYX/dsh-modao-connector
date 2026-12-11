@@ -1,0 +1,54 @@
+{
+  "name": "dsh-modao-connector",
+  "version": "0.2.0",
+  "description": "墨刀连接器：在 DSH 里按需查看、读结构、导出原型，并可按需把墨刀 MCP 工具挂给模型",
+  "type": "module",
+  "license": "MIT",
+  "author": "YG",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuxiaoYX/dsh-modao-connector.git"
+  },
+  "homepage": "https://github.com/yuxiaoYX/dsh-modao-connector#readme",
+  "bugs": {
+    "url": "https://github.com/yuxiaoYX/dsh-modao-connector/issues"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": "*"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "modao",
+    "墨刀",
+    "mcp",
+    "prototype"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
